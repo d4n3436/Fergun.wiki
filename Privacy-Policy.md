@@ -1,5 +1,3 @@
-# Privacy Policy
-
 ## What data we collect
 1. Server configuration (server ID, custom prefix, bot language, disabled commands, etc)
 2. User configuration/stats (user ID, Trivia game points, privacy configuration and blacklist status)
