@@ -14,4 +14,4 @@ Here I will put all the improvements and changes that need to be made in future 
 - [ ] ~~Use a GraphQL library that handles the requests and responses to the AI Dungeon API.~~
 - [x] Find an alternative or create a wrapper for the new free Google Translate/TTS method (the current method no longer works).
 - [ ] Improve the performance and reduce the memory usage of `eval`.
-- [ ] A way to update the modules without restarting the bot.
+- [ ] ~~A way to update the modules without restarting the bot.~~
