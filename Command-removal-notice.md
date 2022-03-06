@@ -25,3 +25,5 @@ The affected commands are:
 - `editsnipe`
 - `bigsnipe`
 - `bigeditsnipe`
+
+Note: If you want to keep using these commands/modules after they've been removed, you can self host the bot ([README.md](https://github.com/d4n3436/Fergun/tree/v1#fergun)). No support will be given for old versions of Fergun nor for non-official bot instances.
