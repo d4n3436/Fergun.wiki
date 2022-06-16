@@ -6,8 +6,6 @@ After considering this for some time, I've decided to remove the AI Dungeon modu
 
 I lost interest on AI Dungeon a long time ago, and I don't really want to spend time maintaining something I don't enjoy anymore.
 
-Currently the module is in maintenance mode (only bug fixes are made).
-
 ### Music module will be removed in May 2022
 
 Fergun was intended to be an utility bot and not a music/multipurpose bot. I added the music module to test myself and know how easy (or hard) is to create a music bot.
